@@ -1,0 +1,26 @@
+{
+  "name": "dawateislami-animation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "9:16 2D animation for dawateislami.m4a (Remotion)",
+  "scripts": {
+    "studio": "remotion studio index.ts",
+    "render:hd": "remotion render index.ts Main out/video-hd.mp4 --crf=18",
+    "render:4k": "remotion render index.ts Main out/video-4k.mp4 --scale=2 --crf=18",
+    "thumb:hd": "remotion still index.ts Thumbnail out/thumbnail-hd.png",
+    "thumb:4k": "remotion still index.ts Thumbnail out/thumbnail-4k.png --scale=2",
+    "analyze": "python3 analyze_audio.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "5.9.3"
+  }
+}
